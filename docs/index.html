@@ -14,8 +14,8 @@
 <meta property="og:url" content="https://dososo.github.io/harmonyos-yingcun/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="style.css?v=2">
-<script defer src="guide.js?v=2"></script>
+<link rel="stylesheet" href="style.css?v=3">
+<script defer src="guide.js?v=3"></script>
 </head>
 <body id="top">
 <header><div class="wrap bar">
@@ -50,45 +50,61 @@
 </section>
 
 <section class="wrap chapter" id="install">
-  <p class="kicker">第一次安装</p>
+  <p class="kicker">安装指南</p>
   <h2>先装轻启，再装映存。</h2>
-  <p class="intro">映存没在华为应用市场上架。手机收到文件后，需要用「轻启商店」这个安装助手，把映存装到桌面。</p>
+  <p class="intro">映存未上架华为应用市场。第一次用「轻启商店」安装，需要本人华为开发者账号和一台电脑或安卓手机。</p>
   <img class="flow" src="media/route.svg" width="900" height="264" alt="用电脑或安卓设备帮鸿蒙手机装好轻启，再用轻启安装映存，最后粘贴链接保存作品。">
   <div class="path-title"><h3>你现在到哪一步了？</h3><a href="#update">已装好，去更新 ›</a></div>
   <div class="paths">
     <details id="prepare" name="path">
-      <summary><span class="icon"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="14" height="12" rx="2"/><path d="M1 19h10"/><rect x="13" y="8" width="9" height="13" fill="white" rx="2"/><path d="M17 18h1"/></svg></span><span>还没装轻启商店<small>第一次需要电脑或另一部安卓手机帮忙</small></span></summary>
+      <summary><span class="icon"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="14" height="12" rx="2"/><path d="M1 19h10"/><rect x="13" y="8" width="9" height="13" fill="white" rx="2"/><path d="M17 18h1"/></svg></span><span>还没装轻启商店<small>先看手机和帮忙的设备是否合适</small></span></summary>
       <div class="body">
-        <h4>先看自己能不能装</h4>
-        <p>在鸿蒙手机「设置 → 关于本机」查看系统版本。按这份教程使用轻启 0.5.2，需要<strong>鸿蒙 6.1.1 或更高版本</strong>。映存本身支持鸿蒙 6.0 起。</p>
-        <p>准备本人的<a href="https://developer.huawei.com/consumer/cn/doc/app/hdc-registration-0000002723008096" target="_blank" rel="noopener">华为开发者账号 ↗</a>，按华为提示完成注册和实名认证。安装过程中要打开手机的开发者模式，允许你信任的设备调试。只有这一部鸿蒙手机、缺少账号或不愿开启调试时，请先<a href="#share">保存本页</a>，无需下载文件。</p>
-        <h4>第一步　准备鸿蒙手机</h4>
-        <p>在「设置」里搜「关于本机」，快速连点「软件版本」7 次，出现提示就停。按提示验证并重启。回到「设置 → 系统 → 开发者选项」，确认开关已打开。<a href="https://consumer.huawei.com/cn/support/content/zh-cn16125049/" target="_blank" rel="noopener">看华为图解 ↗</a></p>
-        <h4>第二步　选一台帮忙的设备</h4>
-        <p>在下面选一种就行。用这台设备打开<a href="https://quietstart.store/#download" target="_blank" rel="noopener">轻启下载页 ↗</a>，拿到<strong>两份轻启</strong>。一份装在帮忙的设备上，一份是给鸿蒙手机的安装文件。现在先不用下载映存。</p>
+        <h4>第一步　先看手机和账号</h4>
+        <ol>
+          <li>在鸿蒙手机「设置」搜「关于本机」。这份教程用的轻启 0.5.2 需要<strong>鸿蒙 6.1.1 或更高版本</strong>。映存本身支持鸿蒙 6.0 起。</li>
+          <li>用本人的华为账号<a href="https://developer.huawei.com/consumer/cn/verified/enrollment" target="_blank" rel="noopener">检查开发者认证 ↗</a>。已有华为账号可直接登录，按提示补齐开发者资料和实名认证。<a href="https://developer.huawei.com/consumer/cn/doc/app/hdc-registration-0000002723008096" target="_blank" rel="noopener">华为注册说明 ↗</a></li>
+        </ol>
+        <p class="hint">手边只有这一部手机，或不想开启调试？先收藏本页，暂时不用下载文件。账号认证也可能需要电脑配合。</p>
+        <h4>第二步　借助另一台设备装轻启</h4>
+        <p>下面选一种。先拿齐两个文件，再开启调试。<strong>本页留在鸿蒙手机上</strong>，跟着看就好。</p>
         <div class="devices">
           <details id="computer" name="helper">
             <summary>我用 Windows 电脑或 Mac</summary>
+            <p>在<strong>电脑</strong>浏览器输入 <a href="https://quietstart.store/#download" target="_blank" rel="noopener">quietstart.store ↗</a>，点「下载轻启商店」。下载文件无需登录。</p>
             <ol>
-              <li>在电脑上下载并安装对应的 Windows 版或 macOS 版轻启。再下载 <b>HarmonyOS 版</b>，把这个 .hap 文件留在电脑里。</li>
-              <li>鸿蒙手机打开「开发者选项 → USB 调试」。用能传数据的线连电脑，解锁手机，确认连接的是自己的电脑再点「允许」。</li>
-              <li>电脑打开轻启，在「目标设备」中选手机，点「登录开发者账号」，在华为页面完成授权。</li>
-              <li>把刚才下载的鸿蒙版轻启拖到「安装包」，核对手机后点「签装」。看到手机桌面出现「轻启商店」，再做第三步。</li>
+              <li><b>给手机的文件。</b>先下载 HarmonyOS 版轻启，文件名以 .hap 结尾。留在电脑的「下载」里，不要双击。</li>
+              <li><b>给电脑的助手。</b>Windows x64 选 Windows 版，运行 .exe 安装。Apple 芯片 Mac 选 macOS 版，解压 .zip，打开「轻启·安装器」。确认能打开再继续。<a href="#helper-help">下载或打开失败？</a></li>
+              <li><b>连接手机。</b>按<a href="#debug">手机图解开启开发者模式</a>和「USB 调试」。用能传数据的线连电脑，解锁手机，核对电脑后点「允许」。</li>
+              <li><b>在电脑上安装。</b>在助手的「目标设备」选中手机。点「登录开发者账号」，在华为页面授权。把第 1 项的 .hap 拖到「安装包」，点「签装」。</li>
             </ol>
-            <p class="hint">请核对下载页支持的电脑型号，当前列出 Windows x64 和 Apple 芯片 Mac。<a target="_blank" rel="noopener" href="https://quietstart.store/guide#guide-mac">对照电脑图解 ↗</a></p>
+            <p class="hint"><a target="_blank" rel="noopener" href="https://quietstart.store/guide#guide-mac">对照轻启的电脑图解 ↗</a>　电脑找不到手机？先确认数据线能传文件，手机已解锁并允许调试。</p>
           </details>
           <details id="android" name="helper">
             <summary>我用另一部安卓手机</summary>
+            <p>在<strong>安卓手机</strong>浏览器输入 <a href="https://quietstart.store/#download" target="_blank" rel="noopener">quietstart.store ↗</a>，点「下载轻启商店」。下载文件无需登录。</p>
             <ol>
-              <li>安卓手机安装 Android 版轻启，再下载 <b>HarmonyOS 版轻启</b>，把 .hap 文件留在安卓手机里。</li>
-              <li>两台手机连同一可信 Wi-Fi 或热点。在鸿蒙手机「开发者选项」打开「无线调试」，查看显示的 IP 地址和端口。</li>
-              <li>安卓轻启点「连接设备」，照抄地址和端口，点「连接」。在鸿蒙手机上核对并允许。</li>
-              <li>安卓轻启点「开发者账号 → 登录」，在华为页面完成授权。看到「调试证书已就绪」，点「导入本地包」，选鸿蒙版轻启，点「签装」。看到鸿蒙桌面有「轻启商店」再继续。</li>
+              <li><b>给鸿蒙手机的文件。</b>先下载 HarmonyOS 版轻启，把 .hap 留在安卓手机的「下载」里。</li>
+              <li><b>给安卓手机的助手。</b>再下 Android 版，安装并打开 .apk。当前是预览版，需 Android 8.0 或更高版本、ARM64。<a href="#helper-help">下载或打开失败？</a></li>
+              <li><b>连接两部手机。</b>连同一可信 Wi-Fi 或热点。鸿蒙手机按<a href="#debug">手机图解开启开发者模式</a>和「无线调试」，查看 IP 地址和端口。安卓助手点「连接设备」，填入地址和端口，点「连接」。在鸿蒙手机核对后允许。</li>
+              <li><b>在安卓上安装。</b>点「开发者账号 → 登录」，在华为页面授权。看到「调试证书已就绪」，点「导入本地包」，选第 1 项的 .hap，点「签装」。</li>
             </ol>
-            <p class="hint">当前安卓助手为预览版，要求 Android 8.0 或更高版本、ARM64。<a target="_blank" rel="noopener" href="https://quietstart.store/guide#guide-android">对照安卓图解 ↗</a></p>
+            <p class="hint"><a target="_blank" rel="noopener" href="https://quietstart.store/guide#guide-android">对照轻启的安卓图解 ↗</a>　如果只看到「本机准备」，点「签装轻启」，再选 Android。</p>
           </details>
         </div>
-        <h4 id="connect">第三步　回到鸿蒙手机，打开轻启</h4>
+        <details id="debug">
+          <summary>怎么打开开发者模式和调试？</summary>
+          <p>先收藏本页，重启后可以接着看。用机主账号进入「设置 → 关于本机」，快速连点「软件版本」7 次，看到提示就停。按提示验证、重启。已经开启可跳过。<a href="https://consumer.huawei.com/cn/support/content/zh-cn16125049/" target="_blank" rel="noopener">华为图解 ↗</a></p>
+          <p>回「设置 → 系统 → 开发者选项」，确认总开关已开。电脑接线选「USB 调试」，安卓帮忙选「无线调试」。只允许自己信任的设备。<a href="https://quietstart.store/guide" target="_blank" rel="noopener">看手机连接图解 ↗</a></p>
+          <p>开好后回到上面的<a href="#computer">电脑步骤</a>或<a href="#android">安卓步骤</a>继续连接。</p>
+        </details>
+        <details id="helper-help">
+          <summary>助手下载失败，或系统不让打开？</summary>
+          <p>先看帮忙设备的下载列表。只有 .hap，说明还差助手。遇到 418 或访问拦截页，先不要继续，稍后回轻启官网重试。若缺的是鸿蒙版轻启，在<b>电脑或安卓手机</b>打开<a href="https://github.com/thx853068675-dev/QSStore/releases/download/v0.5.2/quietstart-installer-0.5.2-unsigned.hap">轻启作者的备用下载链接</a>。这个 .hap 不能代替助手。</p>
+          <p>Mac 助手可能被系统拦下。遇到无法验证开发者、文件损坏等提示，请先停下，保留系统安全设置。改用另一台支持的设备，或等作者提供能正常打开的版本。<a href="https://support.apple.com/zh-cn/102445" target="_blank" rel="noopener">看苹果说明 ↗</a></p>
+          <p><a href="#computer">回电脑步骤 ›</a>　<a href="#android">回安卓步骤 ›</a></p>
+        </details>
+        <h4 id="connect">第三步　回鸿蒙手机，打开轻启</h4>
+        <p>在鸿蒙手机桌面看到「轻启商店」，才算装好助手。首次打开先看使用说明，愿意继续再点「开始体验」。如果先弹出「需要设备授权」，解锁后按提示操作。</p>
         <div class="pair">
           <div>
             <ol>
@@ -96,59 +112,59 @@
               <li>点「登录华为开发者账号」，用本人账号完成授权。密码和验证码只在华为页面输入。</li>
               <li>在手机「开发者选项」开启「无线调试」。回到轻启「我的」，下滑找到「设备连接」，确认显示「已连接」。</li>
             </ol>
-            <p class="hint">若提示「需要设备授权」，先解锁，再点「重试」，核对后允许本机调试。<a href="media/allow.jpg">看提示图</a></p>
+            <p class="hint">若提示「需要设备授权」，确认已开启无线调试，再点「重试」，核对后允许本机调试。<a href="media/allow.jpg">看提示图</a></p>
           </div>
           <figure><a class="slice login" href="media/account.jpg"><img loading="lazy" src="media/account.jpg" alt="轻启我的页面，点蓝色的登录华为开发者账号。点图放大" width="720" height="1560"></a><figcaption>轻启的「我的」页面</figcaption></figure>
         </div>
-        <p class="hint">轻启会使用或申请调试证书。只授权自己的设备，完成后按需关闭调试。若提示删除证书、清除数据，请先停下。</p>
+        <p class="hint">轻启会使用或申请调试证书。若提示删除证书或清除数据，请先停下。等映存装好并能打开，再关闭调试。下次安装或更新前，重新连接轻启。</p>
         <div class="next"><a class="button" href="#subscribe">轻启已就绪，装映存 ›</a><a href="#download">已有安装包 ›</a></div>
       </div>
     </details>
     <details id="subscribe" name="path">
-      <summary><span class="icon"><img src="media/yingcun.svg" width="36" height="36" alt=""></span><span>已有轻启，安装映存<small>在轻启里关注映存，以后在同一个地方更新</small></span></summary>
+      <summary><span class="icon"><img src="media/yingcun.svg" width="36" height="36" alt=""></span><span>已有轻启，安装映存<small>加一次订阅，以后在同一处更新</small></span></summary>
       <div class="body">
-        <p>先确认轻启能安装应用。还没登录，或提示没有连接？<a href="#connect">查看手机授权步骤</a></p>
+        <p>还没登录，或提示没有连接？<a href="#connect">查看手机授权步骤</a></p>
         <h4>第一步　在手机上复制这个地址</h4>
-        <p>这是让轻启找到映存的地址。复制后，切换到「轻启商店」。</p>
-        <div class="copyrow"><input aria-label="轻启要用的映存订阅地址" id="repo" readonly spellcheck="false" value="https://github.com/dososo/harmonyos-yingcun"><button type="button" data-copy="repo">复制订阅地址</button></div>
-        <p class="hint">没复制成功？长按上面一行，全选后点「复制」。<a href="#share">在电脑上看？扫码转到手机</a></p>
-        <h4 id="screens">第二步　照着下面三张图操作</h4>
-        <p class="hint">点图可查看完整画面。轻启 0.5.2 的界面可能随版本改变。</p>
+        <p>复制下面的订阅地址，切换到「轻启商店」。别复制浏览器顶部的网址。</p>
+        <div class="copyrow"><a id="repo" href="https://github.com/dososo/harmonyos-yingcun" aria-label="映存订阅地址，长按复制链接">https://github.com/dososo/harmonyos-yingcun</a><button type="button" data-copy="repo">复制订阅地址</button></div>
+        <p class="hint">不想授权剪贴板？关掉弹窗，<strong>长按上面的网址</strong>，选「复制链接」。<a href="#share">在电脑上看？扫码转到手机</a></p>
+        <h4 id="screens">第二步　在轻启里装映存</h4>
+        <p class="hint">第一次点「安装」是下载文件，第二次才装到手机。下图用轻启 0.5.2 演示，点图可放大。</p>
         <div class="trio">
           <figure>
             <a class="slice add" href="media/subscribe.jpg"><img loading="lazy" src="media/subscribe.jpg" width="720" height="1560" alt="添加订阅弹窗，地址栏和蓝色订阅按钮"></a>
-            <figcaption><b>① 把地址贴进去</b>点底部「管理」→「关注」→「添加订阅」。粘贴地址，点「订阅」。</figcaption>
+            <figcaption><b>① 把地址贴进去</b>点底部「管理 → 关注 → 添加订阅」。长按输入框选「粘贴」，确认末尾是 dososo/harmonyos-yingcun，点「订阅」。<span class="rejoin">手机已有映存？到这里就好，<a href="#update">回去比较版本 ›</a></span></figcaption>
           </figure>
           <figure>
             <a class="slice asset" href="media/release.jpg"><img loading="lazy" src="media/release.jpg" width="720" height="1560" alt="发行文件下，映存安装包右边的安装按钮"></a>
-            <figcaption><b>② 找到映存</b>点列表里的 <strong>harmonyos-yingcun</strong>（窄屏可能显示 harmonyos-…），往下找到「发行文件」。点 .hap 文件右侧的「安装」，等文件下载好。</figcaption>
+            <figcaption><b>② 找到映存</b>点左侧的 <strong>harmonyos-yingcun</strong>（可能缩成 harmonyos-…）。认准作者 dososo，打开「仅正式版」，上滑到「发行文件」，点 .hap 旁的「安装」。</figcaption>
           </figure>
           <figure>
             <a class="slice ok" href="media/confirm.jpg"><img loading="lazy" src="media/confirm.jpg" width="720" height="1560" alt="映存黑色图标和 0.0.25 版本号，下方是安装按钮"></a>
-            <figcaption><b>③ 确认是映存</b>核对黑底橙色圆点图标、名称「映存」和版本 0.0.25。再点一次「安装」，按提示确认。</figcaption>
+            <figcaption><b>③ 确认是映存</b>等下载完成，出现「从本地签装」。核对黑底橙点图标、名称「映存」和版本 0.0.25，再点一次「安装」。</figcaption>
           </figure>
         </div>
-        <p>看到「安装完成」，点「打开应用」。出现<strong>「粘贴视频链接」</strong>就装好了。</p>
-        <p class="hint">找不到映存？核对作者是 dososo，或改用<a href="#download">下载文件后安装</a>。如果看见绿色对勾的「安装验证」，请退出，重新复制上面的地址。</p>
+        <p>看到「安装完成」，点「打开应用」。如果系统询问是否打开映存，点「打开」。看到<strong>「粘贴视频链接」</strong>就装好了。</p>
+        <p class="hint">看到「尚未检查」？点右侧「检查更新」。没有找到文件？<a href="#download">从网页下载原包</a>。如果看见绿色对勾的「安装验证」，请退出，重新复制上面的地址。</p>
         <div class="next"><a class="button" href="#use">试着存第一个视频 ›</a><a href="#help">安装卡住了 ›</a></div>
       </div>
     </details>
     <details id="download" name="path">
-      <summary><span class="icon"><svg viewBox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z M13 2v6h6M11.5 10v7m-3-3 3 3 3-3"/></svg></span><span>收到了 .hap 文件，怎么装？<small>华为分享、聊天收到或浏览器下载，都从这里开始</small></span></summary>
+      <summary><span class="icon"><svg viewBox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z M13 2v6h6M11.5 10v7m-3-3 3 3 3-3"/></svg></span><span>收到了 .hap 文件，怎么装？<small>华为分享、聊天或浏览器下载的文件</small></span></summary>
       <div class="body">
         <p><b>.hap 就是鸿蒙应用的安装文件。</b>先把它保存到手机，记住存在哪个文件夹。提示无法直接打开也没关系，稍后在轻启里选它。</p>
         <p>手机还没有轻启？<a href="#prepare">先装轻启</a>。已经装好但没授权？<a href="#connect">先连接手机</a>。</p>
         <div class="file-row"><div><b>映存 0.0.25</b><code>yingcun-0.0.25-unsigned.hap</code></div><a class="button" href="https://github.com/dososo/harmonyos-yingcun/releases/download/v0.0.25/yingcun-0.0.25-unsigned.hap">下载原包 ↓</a></div>
-        <p class="hint">已有可信原包，无需重复下载。文件来自陌生人或名称对不上时，请从这里重新下载。请选择 .hap。跳过 .zip 压缩包和 install-check 开头的测试文件。</p>
+        <p class="hint">如果华为浏览器弹出「下载」，点「立即下载」。已有可信原包就不用再下。不要选 .zip 压缩包或 install-check 开头的测试文件。</p>
         <div class="pair">
           <div>
-            <h4>在轻启里打开文件</h4>
+            <h4 id="choose-file">在轻启里打开文件</h4>
             <ol>
-              <li>点底部「管理」，点右上角的<strong>工具图标</strong>，选「本地安装」。</li>
-              <li>点「浏览」，打开刚才存放文件的文件夹。勾选映存的 .hap 文件，点「完成」。</li>
-              <li>看到黑底橙点图标，确认应用名为「映存」、版本 0.0.25，点「安装」。装好后点「打开应用」。</li>
+              <li>点底部「管理」，点右上角最右边的<strong>工具图标</strong>，选「从本地签装」。</li>
+              <li>点「浏览 → 下载」，或进入你保存文件的文件夹。勾选映存的 .hap，看到「已选 1/1」再点「完成」。</li>
+              <li>确认是黑底橙点的「映存」。首次装这版请核对 0.0.25，更新时核对要升到的版本。点「安装」，完成后点「打开应用」。</li>
             </ol>
-            <p class="hint">找不到文件？浏览器下载先看「下载」，或「下载与接收 → 下载管理器」。华为分享收到的文件可找「下载与接收 → 华为分享」。聊天文件请先从聊天中另存到「下载」。</p>
+            <p class="hint">找不到文件？浏览器下载先看「下载」，或「下载与接收 → 下载管理器」。华为分享收到的文件先看「浏览 → 华为分享」，也可找「下载与接收 → 华为分享」。聊天文件请先从聊天中另存到「下载」。</p>
           </div>
           <figure><a class="slice tools" href="media/manage.jpg"><img loading="lazy" width="720" height="1560" src="media/manage.jpg" alt="轻启管理页右上角的工具按钮，最右边一个"></a><figcaption>「管理」右上角最右边的工具按钮</figcaption><a href="media/confirm.jpg">查看安装确认画面 ›</a></figure>
         </div>
@@ -167,7 +183,7 @@
       <div class="steps">
         <button type="button" data-shot="home" aria-pressed="true"><span>01</span><span><b>复制链接，回映存点「粘贴」</b>在作品的分享菜单选「复制链接」。回到映存点「粘贴」。单条链接会立即联网解析，可能交给第三方。多条链接可先选一条。</span></button>
         <button type="button" data-shot="wx" aria-pressed="false"><span>02</span><span><b>预览视频，挑你想存的内容</b>轻点画面预览。点「保存图片」存封面，点「复制全文」或「复制文案」保存文字。有两张封面时按尺寸选。无需先下载视频。</span></button>
-        <button type="button" data-shot="save" aria-pressed="false"><span>03</span><span><b>下载完成，再点「保存至图库」</b>有多个画质时先选一档。点「下载视频」，保持映存在前台。完成后点「保存至图库」，去图库的最近项目播放。</span></button>
+        <button type="button" data-shot="save" aria-pressed="false"><span>03</span><span><b>下载完成，再点「保存至图库」</b>有多个画质时先选一档。点「下载视频」，保持映存在前台。等到「已下载」再点「保存至图库」。看见「视频已保存到图库」，打开系统图库，在最近项目里播放。</span></button>
       </div>
       <p class="demo-note">轻点步骤查看实机画面。仅供个人学习，请只粘贴有权保存且平台允许下载的公开链接。画质、封面数量和文案完整度因作品而异。</p>
     </div>
@@ -182,16 +198,18 @@
 <section class="wrap chapter" id="update">
   <p class="kicker">后续更新</p>
   <h2>更新映存，不用先卸载。</h2>
-  <p class="intro">继续用上次的华为开发者账号。先别卸载，版本号相同就不用再装。</p>
+  <p class="intro">先看手机里装的是哪一版，再去轻启找新版。两边都是 <strong>0.0.25</strong>，就不用再装。</p>
   <div class="pair update-row">
-    <figure><a class="slice refresh" href="media/follow.jpg"><img width="720" height="1560" loading="lazy" src="media/follow.jpg" alt="关注列表，yingcun 右侧有检查更新按钮"></a><figcaption>在「关注」找到 harmonyos-yingcun，点右侧「检查更新」</figcaption></figure>
+    <figure><a class="slice refresh" href="media/follow.jpg"><img width="720" height="1560" loading="lazy" src="media/follow.jpg" alt="轻启的关注列表，映存订阅右侧是检查更新按钮"></a><figcaption>点右边查版本，点左边的名称看安装文件。</figcaption></figure>
     <div>
       <ol>
-        <li><b>找新版。</b>轻启「管理 → 关注」，点 harmonyos-yingcun 右边的「检查更新」。如果上回用文件安装，或只看见旧的 <code>yingcun</code>，请先<a href="#subscribe">添加新地址</a>。旧条目可能显示版本号却找不到文件。</li>
-        <li><b>装新版。</b>有更高版本时，点开 harmonyos-yingcun，到「发行文件」点新 .hap 旁的「安装」。核对名称和新版本，再点「安装」。</li>
-        <li><b>看结果。</b>轻启「管理 → 已装」里查版本，再打开映存，试存一个自己的作品，去图库播放。</li>
+        <li><b>查手机里的版本。</b>打开轻启「管理 → 已装」，看「映存」旁的数字。没找到？可到手机「设置 → 应用和元服务 → 应用 → 映存」看名称下方的版本。</li>
+        <li><b>查能下载的版本。</b>到「管理 → 关注」，点 harmonyos-yingcun 右侧的「检查更新」。等「检查中」消失，看名称下的版本号。<strong>没弹提示也要比一下数字。</strong></li>
+        <li><b>有更高版本才安装。</b>继续用上次的华为开发者账号。点左侧名称，打开「仅正式版」，再确认版本更高。往下找「发行文件」，点新 .hap 旁的「安装」。下载完成核对新版，再点「安装」。</li>
+        <li><b>回手机核对。</b>按第 1 步确认版本已变，再打开映存，试存自己的作品。遇到签名冲突、卸载或清数据提示，请停下。</li>
       </ol>
-      <p class="hint">没有订阅也能更新。从<a href="https://github.com/dososo/harmonyos-yingcun/releases/latest">最新版本页</a>取新版 .hap，按<a href="#download">本地安装</a>操作。提示签名冲突、卸载或清数据，请先停下。</p>
+      <p class="hint">只看到旧的 yingcun，或上次是用文件装的？<a href="#subscribe">添加映存订阅</a>，加好后回到第 2 步。也可到<a href="https://github.com/dososo/harmonyos-yingcun/releases/latest">最新版本页</a>，在「Assets」里下载新版 .hap，<a href="#choose-file">从本地签装</a>。</p>
+      <p class="hint">「关注」找新版，「更新」看进度。<a href="#waiting">任务一直在等？</a>　<a href="#renew">提示快到期？</a></p>
     </div>
   </div>
   <details id="renew">
@@ -216,8 +234,8 @@
       <p class="kicker">发给朋友 · 换手机继续看</p>
       <h2>分享这一页就好。</h2>
       <p>朋友能从同一页找到映存、安装图解和更新方法。<br class="wide">想发文件，也可以<a href="#download">下载映存原包</a>，把这页教程一起发给对方。</p>
-      <div class="copyrow"><input id="address" aria-label="发给朋友的产品页地址" readonly value="https://dososo.github.io/harmonyos-yingcun/"><button type="button" data-copy="address">复制分享链接</button></div>
-      <p class="hint">朋友收到文件后，仍需用自己的账号授权安装。切勿分享证书、验证码或账号。</p>
+      <div class="copyrow"><a id="address" href="https://dososo.github.io/harmonyos-yingcun/" aria-label="产品分享地址，长按复制链接">https://dososo.github.io/harmonyos-yingcun/</a><button type="button" data-copy="address">复制分享链接</button></div>
+      <p class="hint">也可长按上面的网址，选「复制链接」。朋友需用自己的账号授权安装。切勿分享证书、验证码或账号。</p>
     </div>
     <figure><img alt="用手机扫描二维码打开映存产品页" src="media/phone.png" width="333" height="333" loading="lazy"><figcaption>手机扫码打开本页</figcaption></figure>
   </div>
@@ -227,10 +245,10 @@
   <p class="kicker">常见问题</p>
   <h2>卡在哪一步？</h2>
   <details><summary>点了下载，桌面却找不到映存</summary>
-    <p>下载只把安装文件放在手机里。已有 .hap 文件，可在轻启里<a href="#download">本地安装</a>。如果是在轻启点的「安装」，还有一次确认，<a href="#screens">看三张图解</a>。聊天窗口无法下载时，请换系统浏览器打开本页。</p>
+    <p>下载只把安装文件放在手机里。已有 .hap 文件，可在轻启里<a href="#choose-file">从本地签装</a>。如果是在轻启点的「安装」，还有一次确认，<a href="#screens">看三张图解</a>。聊天窗口无法下载时，请换系统浏览器打开本页。</p>
   </details>
-  <details><summary>轻启提示等待登录、需要授权，或一直在排队</summary>
-    <p>点轻启「管理 → 更新」里的任务名，先看卡在哪一步。等登录就回「发现」点右上角人像，<a href="#connect">登录并连接设备</a>，再回任务点「继续安装」。需要授权时解锁本机，点「重试」，核对设备后确认。不要重复提交。</p>
+  <details id="waiting"><summary>轻启提示等待登录、需要授权，或一直在排队</summary>
+    <p>点轻启「管理 → 更新」里的任务名，先看卡在哪一步。等登录就回「发现」点右上角人像，<a href="#connect">登录并连接设备</a>，再回任务点「继续安装」。只有「前往登录」时，先完成本人授权。需要授权时解锁本机，点「重试」，核对设备后确认。不要重复提交。</p>
   </details>
   <details><summary>打开后是绿色对勾，怎么没有视频功能？</summary>
     <p>那是单独的「安装验证」工具。装映存无需先安装或升级它。请<a href="#subscribe">复制映存的订阅地址</a>，认准黑底橙点图标和「映存」。想了解之前的测试，可看<a href="https://github.com/dososo/harmonyos-yingcun/blob/main/VERIFICATION.md">安装与更新验证记录</a>。</p>

@@ -3,20 +3,17 @@ let timer
 function message(text) {
   clearTimeout(timer)
   statusText.textContent = text
-  timer = setTimeout(() => { statusText.textContent = '' }, 5400)
+  if (text) timer = setTimeout(() => { statusText.textContent = '' }, 5400)
 }
 
 async function copyAddress(button) {
   const field = document.getElementById(button.dataset.copy)
   try {
-    await navigator.clipboard.writeText(field.value)
+    await navigator.clipboard.writeText(field.href)
     message(field.id === 'repo' ? '订阅地址已复制。打开轻启，点「管理 → 关注 → 添加订阅」。' : '分享链接已复制，可以发给朋友了。')
   } catch {
-    field.scrollIntoView({ block: 'center' })
     field.focus({ preventScroll: true })
-    field.select()
-    field.setSelectionRange(0, field.value.length)
-    message('已选中地址。请长按或右键，选择「复制」。')
+    message('请长按上面的网址，选择「复制链接」。电脑上可右键复制链接地址。')
   }
 }
 document.querySelectorAll('[data-copy]').forEach(button => {
@@ -26,6 +23,9 @@ document.querySelectorAll('[data-copy]').forEach(button => {
 function revealGuide() {
   const target = document.getElementById(location.hash.slice(1))
   if (!target) return
+  if (target.id === 'install') {
+    document.querySelectorAll('.paths > details[open]').forEach(path => { path.open = false })
+  }
   for (let part = target; part; part = part.parentElement) {
     if (part instanceof HTMLDetailsElement) part.open = true
   }
@@ -63,14 +63,19 @@ steps.forEach(button => button.addEventListener('click', () => {
 const video = document.querySelector('video')
 const poster = document.querySelector('.movie-play')
 const playLink = document.querySelector('a[href="#film"]')
+function showPlaybackError() {
+  poster.hidden = false
+  message('播放中断，请点「播放短片」重试，或单独打开视频。')
+}
+video.addEventListener('error', showPlaybackError)
 function playMovie() {
+  if (video.error) video.load()
+  message('')
   video.controls = true
   poster.hidden = true
   video.focus({ preventScroll: true })
   video.play().catch(error => {
-    if (error.name === 'AbortError') return
-    poster.hidden = false
-    message('播放未开始，可重试或点「单独打开视频」。')
+    if (error.name !== 'AbortError' && !video.error) showPlaybackError()
   })
 }
 video.controls = false

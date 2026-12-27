@@ -36,24 +36,25 @@
 <details>
 <summary><b>我还没有轻启，具体怎么装？</b></summary>
 
-1. **准备手机。** 在鸿蒙手机「设置」搜「关于本机」，连续点「软件版本」7 次，出现提示就停。按提示验证、重启，再看「设置 → 系统 → 开发者选项」。[华为操作图解](https://consumer.huawei.com/cn/support/content/zh-cn16125049/) · [注册华为开发者账号](https://developer.huawei.com/consumer/cn/doc/app/hdc-registration-0000002723008096)
-2. **选一个帮手。** 用电脑或另一部安卓手机打开[轻启下载页](https://quietstart.store/#download)。给帮忙的设备安装对应版本的轻启，再下载 **HarmonyOS 版轻启**，先保存在这台设备上。
-3. **把轻启装到鸿蒙手机。** 电脑可用数据线连接，安卓可用同一 Wi-Fi 连接。只允许自己信任的设备。按图登录授权，选择刚下载的鸿蒙版轻启，点「签装」。[跟着电脑图解做](https://quietstart.store/guide#guide-mac) · [跟着安卓图解做](https://quietstart.store/guide#guide-android)
-4. **回到鸿蒙手机。** 打开轻启，点「发现」右上角的人像进入「我的」。完成华为开发者账号登录和授权。在开发者选项打开「无线调试」，回「我的」查看「设备连接」。显示「已连接」就可以装映存了。[看手机授权图解](https://dososo.github.io/harmonyos-yingcun/#connect)
+1. **先检查条件。** 在鸿蒙手机「设置」搜「关于本机」，看系统版本。用本人的华为账号[检查开发者认证](https://developer.huawei.com/consumer/cn/verified/enrollment)。只有这一部手机，或不愿开启调试，可以先收藏本页。
+2. **把教程留在鸿蒙手机上。** 在帮忙的电脑或安卓手机上输入 [quietstart.store](https://quietstart.store/#download)，点「下载轻启商店」。先下载 HarmonyOS 版 .hap，留在这台设备里。再下载并打开对应的助手。Windows x64 选 .exe，Apple 芯片 Mac 选 .zip，安卓设备选 .apk。[电脑步骤](https://dososo.github.io/harmonyos-yingcun/#computer) · [安卓步骤](https://dososo.github.io/harmonyos-yingcun/#android) · [助手下不来或打不开](https://dososo.github.io/harmonyos-yingcun/#helper-help)
+3. **连接手机。** 在「关于本机」连续点「软件版本」7 次，看到提示就停，按提示验证、重启。回「设置 → 系统 → 开发者选项」，电脑接线选「USB 调试」，安卓帮忙选「无线调试」，只允许自己信任的设备。[华为图解](https://consumer.huawei.com/cn/support/content/zh-cn16125049/)
+4. **在助手里装轻启。** 选中鸿蒙手机，登录开发者账号并授权。选择刚下载的鸿蒙版轻启，点「签装」。在鸿蒙手机桌面看见「轻启商店」后继续。
+5. **回到鸿蒙手机。** 打开轻启，阅读首次使用说明。点「发现」右上角人像进入「我的」，完成华为授权。开启「无线调试」，确认「设备连接」显示「已连接」。等映存装好能打开后再关闭调试。[看手机授权图解](https://dososo.github.io/harmonyos-yingcun/#connect)
 
 </details>
 
 ### 已有轻启，安装映存
 
-在手机上[打开安装图解](https://dososo.github.io/harmonyos-yingcun/#subscribe)，点「复制订阅地址」，也可以复制下面这一行。这个地址能让轻启找到映存，以后也用它检查更新。
+在手机上[打开安装图解](https://dososo.github.io/harmonyos-yingcun/#subscribe)，点「复制订阅地址」，不想授权剪贴板，可以长按图解里的订阅网址，选「复制链接」。粘贴到轻启的地址是下面这一行。
 
 ```text
 https://github.com/dososo/harmonyos-yingcun
 ```
 
-1. **粘贴地址。** 打开轻启「管理 → 关注 → 添加订阅」，粘贴，点「订阅」。
-2. **取回文件。** 点开 `harmonyos-yingcun`（窄屏可能只显示 harmonyos-…），在「发行文件」找到 .hap，点右侧「安装」。
-3. **确认安装。** 看清黑底橙点的图标、名称「映存」和版本 **0.0.25**，再点一次「安装」。完成后点「打开应用」，看到「粘贴视频链接」就装好了。
+1. **粘贴地址。** 打开轻启「管理 → 关注 → 添加订阅」，长按输入框选「粘贴」，核对地址，点「订阅」。**已经装过映存，直接去[比较版本](#有新版怎么更新)。**
+2. **取回文件。** 若显示「尚未检查」，点「检查更新」。点左侧 `harmonyos-yingcun`（可能缩成 harmonyos-…），认准作者 dososo，打开「仅正式版」。在「发行文件」点 .hap 旁的「安装」，等待下载。
+3. **确认安装。** 看到「从本地签装」，核对黑底橙点图标、名称「映存」和版本 **0.0.25**，再点一次「安装」。完成后点「打开应用」，看到「粘贴视频链接」就装好了。
 
 <table>
 <tr><th width="33%">① 粘贴地址</th><th width="34%">② 取回文件</th><th width="33%">③ 确认安装</th></tr>
@@ -65,7 +66,7 @@ https://github.com/dososo/harmonyos-yingcun
 ### 朋友发来了安装包
 
 1. 把收到的 .hap 文件保存到手机，记住文件夹。只有链接时可以[下载映存 0.0.25 原包](https://github.com/dososo/harmonyos-yingcun/releases/download/v0.0.25/yingcun-0.0.25-unsigned.hap)。请只使用可信来源的文件。
-2. 打开轻启，点「管理」右上角的工具图标，选「本地安装」。点「浏览」，到刚才的文件夹选中映存，点「完成」。从浏览器下载的可查「下载」或「下载与接收 → 下载管理器」。
+2. 打开轻启，点「管理」右上角最右边的工具图标，选「从本地签装」。点「浏览 → 下载」或「浏览 → 华为分享」。选中映存文件，看到「已选 1/1」，点「完成」。
 3. 核对名称、图标和版本后点「安装」。如果看到的是绿色对勾的「安装验证」，请先退出，重新获取映存。[看本地安装图解](https://dososo.github.io/harmonyos-yingcun/#download)
 
 ## 保存第一条视频
@@ -75,7 +76,7 @@ https://github.com/dososo/harmonyos-yingcun
 <tr><td><img src="https://dososo.github.io/harmonyos-yingcun/media/home.jpg" alt="映存首页和粘贴按钮"></td><td><img src="https://dososo.github.io/harmonyos-yingcun/media/bili.jpg" alt="同一页预览视频、选择封面和复制全文"></td><td><img src="https://dososo.github.io/harmonyos-yingcun/media/save.jpg" alt="下载完成后点保存至图库"></td></tr>
 </table>
 
-- **视频**　在作品的「分享」菜单点「复制链接」，回映存点「粘贴」。轻点画面预览。按可选画质点「下载视频」，保持映存在前台，完成后再点「保存至图库」。打开图库播放。
+- **视频**　在作品的「分享」菜单点「复制链接」，回映存点「粘贴」。轻点画面预览。按可选画质点「下载视频」，保持映存在前台，看到「已下载」，再点「保存至图库」。等到「视频已保存到图库」，到图库最近项目播放。
 - **封面**　点缩略图查看，点「保存图片」。有两种尺寸时，选需要的那张。
 - **文案**　点「复制全文」「复制标题」或「复制文案」。正文收起时也能复制。
 
@@ -83,9 +84,10 @@ https://github.com/dososo/harmonyos-yingcun
 
 ## 有新版怎么更新
 
-1. **保留原应用。** 用上次的华为开发者账号，在轻启「管理 → 关注」找到 `harmonyos-yingcun`，点「检查更新」。用文件装的，或只看到旧的 `yingcun` 时，先[加上新地址](https://dososo.github.io/harmonyos-yingcun/#subscribe)。
-2. **只装更高的版本。** 进入「发行文件」选新 .hap，核对名称与版本，再点安装。也可从[新版下载页](https://github.com/dososo/harmonyos-yingcun/releases/latest)取文件，在轻启本地安装。
-3. **看是否更新成功。** 到「管理 → 已装」核对版本，再打开映存，试存一个自己的作品。遇到签名冲突、卸载或清数据提示时先停下。
+1. **先看手机里装的版本。** 轻启「管理 → 已装」里看映存旁的数字。找不到可去手机「设置 → 应用和元服务 → 应用 → 映存」，看名称下的版本。
+2. **再看可下载的版本。** 到「管理 → 关注」，点 `harmonyos-yingcun` 右侧的「检查更新」。等「检查中」消失，看名称下的数字。两边都是 0.0.25 就不用再装。只有老订阅 `yingcun` 或之前用文件装的，先[添加新地址](https://dososo.github.io/harmonyos-yingcun/#subscribe)。
+3. **有更高版本才安装。** 保留原应用，继续用上次的账号并连接手机。点左侧名称，打开「仅正式版」，确认版本更高。到「发行文件」点新 .hap 旁的「安装」，核对后再点「安装」。也可从[最新版本页](https://github.com/dososo/harmonyos-yingcun/releases/latest)的「Assets」取新版 .hap，[从本地签装](https://dososo.github.io/harmonyos-yingcun/#choose-file)。
+4. **回到第 1 步确认版本已变。** 再打开映存，试存自己的作品。遇到签名冲突、卸载或清数据提示时请停下。[任务一直等待](https://dososo.github.io/harmonyos-yingcun/#waiting) · [看更新图解](https://dososo.github.io/harmonyos-yingcun/#update)
 
 <details>
 <summary><b>没有新版，轻启却说快到期了？</b></summary>
