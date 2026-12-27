@@ -4,23 +4,25 @@
 
 **鸿蒙原生视频下载工具**
 
-[**安装映存 →**](https://dososo.github.io/harmonyos-yingcun/#install)　 ·　 [**▶ 看 60 秒宣传片**](https://dososo.github.io/harmonyos-yingcun/#film)　 ·　 [如何使用](#保存第一条视频)　 ·　 [更新](#有新版怎么更新)　 ·　 [关于作者](#关于作者)
+[**安装映存**](https://dososo.github.io/harmonyos-yingcun/#install)　·　[**▶ 看 60 秒宣传片**](https://dososo.github.io/harmonyos-yingcun/#film)
 
-<a href="https://dososo.github.io/harmonyos-yingcun/"><img src="docs/media/cover.jpg" width="100%" alt="映存。视频、封面、文案，一页就够了。点开产品介绍和安装图解。"></a>
+<a href="https://dososo.github.io/harmonyos-yingcun/"><img src="https://dososo.github.io/harmonyos-yingcun/media/cover.jpg" width="100%" alt="映存。视频、封面、文案，一页就够了。点开产品介绍和安装图解。"></a>
 
 **七个平台，一个用法。**
 
-微信视频号　·　抖音　·　哔哩哔哩　·　小红书　·　微博　·　X　·　YouTube
+微信视频号 · 抖音 · 哔哩哔哩 · 小红书 · 微博 · X · YouTube
 
 </div>
 
 把作品链接粘贴到映存，先看视频，再挑画质。只想保存一张封面，或者复制标题和正文，也可以直接在同一页完成。
 
+[首次安装](#第一次安装)　·　[怎么用](#保存第一条视频)　·　[更新](#有新版怎么更新)　·　[关于作者](#关于作者)
+
 ## 第一次安装
 
 映存目前没有上架华为应用市场。先用电脑或安卓设备帮鸿蒙手机装好「轻启商店」，再用轻启把映存装到桌面。
 
-<a href="https://dososo.github.io/harmonyos-yingcun/#install"><img src="docs/media/route.svg" width="100%" alt="第一步，电脑或安卓设备帮助安装轻启。第二步，在鸿蒙手机用轻启安装映存。第三步，粘贴作品链接，保存视频到图库。"></a>
+<a href="https://dososo.github.io/harmonyos-yingcun/#install"><img src="https://dososo.github.io/harmonyos-yingcun/media/route.svg" width="100%" alt="第一步，电脑或安卓设备帮助安装轻启。第二步，在鸿蒙手机用轻启安装映存。第三步，粘贴作品链接，保存视频到图库。"></a>
 
 | 你现在的情况 | 从这里开始 |
 | --- | --- |
@@ -55,7 +57,7 @@ https://github.com/dososo/harmonyos-yingcun
 
 <table>
 <tr><th width="33%">① 粘贴地址</th><th width="34%">② 取回文件</th><th width="33%">③ 确认安装</th></tr>
-<tr><td><img src="docs/media/subscribe.jpg" alt="轻启中添加订阅的窗口"></td><td><img src="docs/media/release.jpg" alt="在发行文件找到映存安装包"></td><td><img src="docs/media/confirm.jpg" alt="映存图标、版本和安装按钮"></td></tr>
+<tr><td><img src="https://dososo.github.io/harmonyos-yingcun/media/subscribe.jpg" alt="轻启中添加订阅的窗口"></td><td><img src="https://dososo.github.io/harmonyos-yingcun/media/release.jpg" alt="在发行文件找到映存安装包"></td><td><img src="https://dososo.github.io/harmonyos-yingcun/media/confirm.jpg" alt="映存图标、版本和安装按钮"></td></tr>
 </table>
 
 上图为轻启 0.5.2 在鸿蒙模拟器中的操作画面。按钮位置可能随版本变化。[等待登录或其他问题](https://dososo.github.io/harmonyos-yingcun/#help)
@@ -70,7 +72,7 @@ https://github.com/dososo/harmonyos-yingcun
 
 <table>
 <tr><th width="33%">① 粘贴分享链接</th><th width="34%">② 预览并选画质</th><th width="33%">③ 保存至图库</th></tr>
-<tr><td><img src="docs/media/home.jpg" alt="映存首页和粘贴按钮"></td><td><img src="docs/media/bili.jpg" alt="同一页预览视频、选择封面和复制全文"></td><td><img src="docs/media/save.jpg" alt="下载完成后点保存至图库"></td></tr>
+<tr><td><img src="https://dososo.github.io/harmonyos-yingcun/media/home.jpg" alt="映存首页和粘贴按钮"></td><td><img src="https://dososo.github.io/harmonyos-yingcun/media/bili.jpg" alt="同一页预览视频、选择封面和复制全文"></td><td><img src="https://dososo.github.io/harmonyos-yingcun/media/save.jpg" alt="下载完成后点保存至图库"></td></tr>
 </table>
 
 - **视频**　在作品的「分享」菜单点「复制链接」，回映存点「粘贴」。轻点画面预览。按可选画质点「下载视频」，保持映存在前台，完成后再点「保存至图库」。打开图库播放。
