@@ -1,113 +1,118 @@
 <div align="center">
 
-<img src="docs/media/yingcun.svg" alt="映存图标" width="94">
+# 映存
 
-# 映存 · Yingcun
+**鸿蒙原生视频下载工具**
 
-**视频、封面、文案，一页就够了。**
+[**安装映存 →**](https://dososo.github.io/harmonyos-yingcun/#install)　 ·　 [**▶ 看 60 秒宣传片**](https://dososo.github.io/harmonyos-yingcun/#film)　 ·　 [如何使用](#保存第一条视频)　 ·　 [更新](#有新版怎么更新)　 ·　 [关于作者](#关于作者)
 
-[![版本](https://img.shields.io/badge/版本-0.0.25-CB421F.svg)](https://github.com/dososo/yingcun/releases/tag/v0.0.25)
-[![平台](https://img.shields.io/badge/手机-HarmonyOS%206.0%2B-222222.svg)](#安装前准备)
-[![分发](https://img.shields.io/badge/安装-轻启商店-395A56.svg)](#安装映存)
+<a href="https://dososo.github.io/harmonyos-yingcun/"><img src="docs/media/cover.jpg" width="100%" alt="映存。视频、封面、文案，一页就够了。点开产品介绍和安装图解。"></a>
 
-**[打开产品介绍与安装图解](https://dososo.github.io/yingcun/)**　·　[安装映存](#安装映存)　·　[更新](#更新映存)　·　[续签](#续签)　·　[下载原包](https://github.com/dososo/yingcun/releases/download/v0.0.25/yingcun-0.0.25-unsigned.hap)
+**七个平台，一个用法。**
 
-<a href="https://dososo.github.io/yingcun/"><img src="docs/media/cover.jpg" width="100%" alt="映存，鸿蒙原生视频下载工具。视频、封面、文案，一页就够了。"></a>
+微信视频号　·　抖音　·　哔哩哔哩　·　小红书　·　微博　·　X　·　YouTube
 
 </div>
 
-## 七个平台，一个用法
+把作品链接粘贴到映存，先看视频，再挑画质。只想保存一张封面，或者复制标题和正文，也可以直接在同一页完成。
 
-映存是一款鸿蒙原生视频下载工具。微信视频号、抖音、哔哩哔哩、小红书、微博、X、YouTube，都从「分享 → 复制链接」开始。
+## 第一次安装
 
-<table>
-<tr><th width="33%">①　粘贴链接</th><th width="34%">②　预览作品</th><th width="33%">③　保存至图库</th></tr>
-<tr><td><img src="docs/media/home.jpg" alt="作品分享链接输入框和粘贴按钮"></td><td><img src="docs/media/bili.jpg" alt="预览视频、两张封面、文案和画质选项"></td><td><img src="docs/media/save.jpg" alt="成片下载完成后点击保存至图库"></td></tr>
-</table>
+映存目前没有上架华为应用市场。先用电脑或安卓设备帮鸿蒙手机装好「轻启商店」，再用轻启把映存装到桌面。
 
-- **视频**　回到映存点「粘贴」。单条链接会立即联网解析，可能交给第三方。核对作品，轻点画面预览。有多个档位时可选画质。点「下载视频」，等下载或合并完成，再点「保存至图库」。切换作品前请先保存。
-- **封面**　点缩略图查看。作品有多种规格时，按尺寸选择对应的「保存图片」，不必先下载视频。
-- **文案**　按作品提供的内容显示「复制全文」「复制标题」或「复制文案」。正文折叠时也可以直接复制。
+<a href="https://dososo.github.io/harmonyos-yingcun/#install"><img src="docs/media/route.svg" width="100%" alt="第一步，电脑或安卓设备帮助安装轻启。第二步，在鸿蒙手机用轻启安装映存。第三步，粘贴作品链接，保存视频到图库。"></a>
 
-以上画面来自映存实机录屏。七个平台均有作者作品样本测试，结果受平台、作品、网络和解析服务影响。并非每条链接都有完整正文、多个画质或两种封面。
-
-> [!IMPORTANT]
-> 请仅作个人学习使用，限本人有权处理且平台允许下载的公开作品。映存无需登录视频平台，解析会联网并使用第三方服务。[了解链接和数据去向](#使用与隐私)
-
-## 安装前准备
-
-| 你的情况 | 下一步 |
+| 你现在的情况 | 从这里开始 |
 | --- | --- |
-| 已经能用轻启商店正常签装应用 | [直接添加订阅](#安装映存) |
-| 还没装轻启商店 | 准备电脑或安卓设备，打开[轻启作者的安装指南](https://quietstart.store/guide)，按实际设备开启开发者模式并完成轻启签装 |
-| 已经装好映存 | 保留现有应用，按需要查看[更新](#更新映存)或[续签](#续签) |
+| 还没有轻启 | [准备手机，选电脑或安卓设备帮忙](https://dososo.github.io/harmonyos-yingcun/#prepare) |
+| 已有轻启 | [复制映存地址，跟着三张图装好](https://dososo.github.io/harmonyos-yingcun/#subscribe) |
+| 朋友发来一个 .hap 文件 | [保存文件，在轻启里打开](https://dososo.github.io/harmonyos-yingcun/#download) |
+| 已经装好映存 | [试存第一条视频](https://dososo.github.io/harmonyos-yingcun/#use) · [检查更新](https://dososo.github.io/harmonyos-yingcun/#update) · [快到期了](https://dososo.github.io/harmonyos-yingcun/#renew) |
 
-映存最低支持鸿蒙 6.0（API 20）手机。轻启商店另有系统要求，本指南使用的轻启 0.5.2 需要 API 24 或更高。第一次请在轻启「我的」登录本人的华为开发者账号，按提示连接本机无线调试，确认「设备连接」显示「已连接」。只授权你信任的设备。
-
-## 安装映存
-
-**复制下面这一行到轻启。** 这是仓库订阅地址。也可以在[手机介绍页](https://dososo.github.io/yingcun/#subscribe)点「复制订阅地址」，看到「已复制订阅地址」就去轻启粘贴。提示手动复制时再长按地址，全选后复制。
-
-```text
-https://github.com/dososo/yingcun
-```
-
-1. 轻启底部点「管理」，切到「关注」，点「添加订阅」。[看输入框位置](docs/media/subscribe.jpg)
-2. 粘贴仓库地址，点「订阅」，核对作者 `dososo` 和仓库名 `yingcun`。
-3. 点仓库名称，建议开启「仅正式版」。下滑到「发行文件」，点 `yingcun-0.0.25-unsigned.hap` 右边的「安装」。
-4. 确认名称 **映存**、版本 **0.0.25** 和包名 `com.blcaptain.yingcun.r1`，再次点「安装」。助手会用你的调试授权签名。
-5. 看到「安装完成」，点「打开应用」。看到「粘贴视频链接」，就可以开始了。
-
-<table>
-<tr><th width="33%">①　添加订阅</th><th width="34%">②　选择发行文件</th><th width="33%">③　核对映存和版本</th></tr>
-<tr><td><img src="docs/media/subscribe.jpg" alt="添加订阅窗口内填写了映存的仓库地址"></td><td><img src="docs/media/release.jpg" alt="在发行文件一栏选择映存的 HAP"></td><td><img src="docs/media/confirm.jpg" alt="安装前确认应用名为映存，版本为 0.0.25"></td></tr>
-</table>
-
-以上为轻启 0.5.2 在鸿蒙模拟器中的实际画面。第一次点「安装」是取回文件，第二次才开始签装。若卡在「等待登录」，到轻启「我的」完成开发者账号授权，再回到任务点「继续安装」。
+**第一次用轻启**，请准备鸿蒙 6.1.1 或更高版本的手机、支持的电脑或安卓设备，以及本人的华为开发者账号。需要开启开发者模式并授权。映存本身支持鸿蒙 6.0 起，本指南所用的轻启 0.5.2 对系统要求更高。
 
 <details>
-<summary><b>订阅加载不了，或已经用浏览器下载了文件</b></summary>
+<summary><b>我还没有轻启，具体怎么装？</b></summary>
 
-用系统浏览器[下载 0.0.25 未签名原包](https://github.com/dososo/yingcun/releases/download/v0.0.25/yingcun-0.0.25-unsigned.hap)。在轻启「管理」点右上角工具图标，选择「本地安装」。在「浏览 → 下载」找到 HAP，点「完成」，核对包名与版本后签装。系统界面不同也可以查看「下载与接收 → 下载管理器」。
-
-下载只会保存文件，需要轻启签装后才能打开。手机使用后缀为 `.hap` 的文件。GitHub 自动生成的压缩包只有网页和公开说明，不能安装。
+1. **准备手机。** 在鸿蒙手机「设置」搜「关于本机」，连续点「软件版本」7 次，出现提示就停。按提示验证、重启，再看「设置 → 系统 → 开发者选项」。[华为操作图解](https://consumer.huawei.com/cn/support/content/zh-cn16125049/) · [注册华为开发者账号](https://developer.huawei.com/consumer/cn/doc/app/hdc-registration-0000002723008096)
+2. **选一个帮手。** 用电脑或另一部安卓手机打开[轻启下载页](https://quietstart.store/#download)。给帮忙的设备安装对应版本的轻启，再下载 **HarmonyOS 版轻启**，先保存在这台设备上。
+3. **把轻启装到鸿蒙手机。** 电脑可用数据线连接，安卓可用同一 Wi-Fi 连接。只允许自己信任的设备。按图登录授权，选择刚下载的鸿蒙版轻启，点「签装」。[跟着电脑图解做](https://quietstart.store/guide#guide-mac) · [跟着安卓图解做](https://quietstart.store/guide#guide-android)
+4. **回到鸿蒙手机。** 打开轻启，点「发现」右上角的人像进入「我的」。完成华为开发者账号登录和授权。在开发者选项打开「无线调试」，回「我的」查看「设备连接」。显示「已连接」就可以装映存了。[看手机授权图解](https://dososo.github.io/harmonyos-yingcun/#connect)
 
 </details>
 
-## 更新映存
+### 已有轻启，安装映存
 
-如果上次是手动安装的，可以先[添加订阅](#安装映存)，也可以从[最新发行页](https://github.com/dososo/yingcun/releases/latest)下载新版 HAP，用原账号在轻启中本地覆盖安装。
+在手机上[打开安装图解](https://dososo.github.io/harmonyos-yingcun/#subscribe)，点「复制订阅地址」，也可以复制下面这一行。这个地址能让轻启找到映存，以后也用它检查更新。
 
-在轻启「管理 → 关注」找到 `dososo/yingcun`，点「检查更新」。首次公开版本是 0.0.25。出现更高版本时，进入仓库，查看发行说明，下载新版 HAP。用原账号覆盖安装，再去「已装」核对版本。打开映存试存一条有权使用的作品，到图库确认能正常播放。
+```text
+https://github.com/dososo/harmonyos-yingcun
+```
 
-若当前版本相同，无需重复安装。从其他渠道装过映存的用户，请先确认签名身份兼容。遇到签名冲突、卸载或清除数据提示时，请先停下。
+1. **粘贴地址。** 打开轻启「管理 → 关注 → 添加订阅」，粘贴，点「订阅」。
+2. **取回文件。** 点开 `harmonyos-yingcun`（窄屏可能只显示 harmonyos-…），在「发行文件」找到 .hap，点右侧「安装」。
+3. **确认安装。** 看清黑底橙点的图标、名称「映存」和版本 **0.0.25**，再点一次「安装」。完成后点「打开应用」，看到「粘贴视频链接」就装好了。
 
-## 续签
+<table>
+<tr><th width="33%">① 粘贴地址</th><th width="34%">② 取回文件</th><th width="33%">③ 确认安装</th></tr>
+<tr><td><img src="docs/media/subscribe.jpg" alt="轻启中添加订阅的窗口"></td><td><img src="docs/media/release.jpg" alt="在发行文件找到映存安装包"></td><td><img src="docs/media/confirm.jpg" alt="映存图标、版本和安装按钮"></td></tr>
+</table>
 
-调试签名有期限。更新看版本号，续签看有效期。建议提前保留同版本原包。
+上图为轻启 0.5.2 在鸿蒙模拟器中的操作画面。按钮位置可能随版本变化。[等待登录或其他问题](https://dososo.github.io/harmonyos-yingcun/#help)
 
-1. 在轻启「管理 → 已装」找到映存。若名字显示为 `r1`，点卡片查看包名、已装版本和到期日。
-2. 回到列表，将这张卡片**从右向左滑到底**，点「续签」。注意旁边还有「卸载」。
-3. 点「选择安装包」，找「浏览 → 下载」里相同版本的 HAP，文件名可能多一段编号。找不到就从[历史版本](https://github.com/dososo/yingcun/releases)取回同版原件。选错可重新选择。
-4. 点「完成」，确认后点「开始续签」。等任务结束，检查实际到期日是否后移，再打开映存确认。若日期相同，不要反复重签。预计日期只能作参考。
+### 朋友发来了安装包
 
-轻启自己也有签名期限。若助手打不开，先查[轻启指南](https://quietstart.store/guide)。遇到证书名额不足、删证或卸载提示，请先停下，旧证书可能被其他应用共用。
+1. 把收到的 .hap 文件保存到手机，记住文件夹。只有链接时可以[下载映存 0.0.25 原包](https://github.com/dososo/harmonyos-yingcun/releases/download/v0.0.25/yingcun-0.0.25-unsigned.hap)。请只使用可信来源的文件。
+2. 打开轻启，点「管理」右上角的工具图标，选「本地安装」。点「浏览」，到刚才的文件夹选中映存，点「完成」。从浏览器下载的可查「下载」或「下载与接收 → 下载管理器」。
+3. 核对名称、图标和版本后点「安装」。如果看到的是绿色对勾的「安装验证」，请先退出，重新获取映存。[看本地安装图解](https://dososo.github.io/harmonyos-yingcun/#download)
 
-> 轻启的保数据更新和同版换签已用独立测试应用实测。映存首次在此渠道发行，后续版本覆盖、到期延长和跨期启动仍需实际复验。
+## 保存第一条视频
 
-## 使用与隐私
+<table>
+<tr><th width="33%">① 粘贴分享链接</th><th width="34%">② 预览并选画质</th><th width="33%">③ 保存至图库</th></tr>
+<tr><td><img src="docs/media/home.jpg" alt="映存首页和粘贴按钮"></td><td><img src="docs/media/bili.jpg" alt="同一页预览视频、选择封面和复制全文"></td><td><img src="docs/media/save.jpg" alt="下载完成后点保存至图库"></td></tr>
+</table>
 
-- 单条有效分享会在粘贴后开始解析。多条链接先由你选择。映存联系原平台，并可能向[求原图](https://ynvan.com/wechat-channels#api)发送选中作品的网址、必要媒体地址、格式和任务信息。分享附言留在本机。
-- 查询 X 备用规格可能将作品编号发送到 [FxEmbed](https://docs.fxembed.com/)。YouTube 原站特定网络故障时可能向 [YT Toolkit](https://yttools.pro/terms) 提交作品编号补正文。主动选择「改用备用解析」才会将标准作品网址发给 [WebDownloader](https://save.brianrianrehan.com/legal)。
-- 服务方可能处理 IP 地址、客户端信息、网址和任务记录。它们可能限流、改动接口或停止服务。请勿提交私密内容、登录凭据或含令牌的链接。若不同意，请勿提交。
-- 视频先下载到应用临时目录，点击保存后才写入系统图库。复制文案会写入系统剪贴板。安装与签名另涉及 GitHub、轻启商店和华为账号服务。
+- **视频**　在作品的「分享」菜单点「复制链接」，回映存点「粘贴」。轻点画面预览。按可选画质点「下载视频」，保持映存在前台，完成后再点「保存至图库」。打开图库播放。
+- **封面**　点缩略图查看，点「保存图片」。有两种尺寸时，选需要的那张。
+- **文案**　点「复制全文」「复制标题」或「复制文案」。正文收起时也能复制。
 
-## 版本与反馈
+以上为实机录屏画面。画质、封面数量和文案因作品而异。[播放 60 秒宣传片](https://dososo.github.io/harmonyos-yingcun/#film)
 
-[发行说明及 SHA-256](https://github.com/dososo/yingcun/releases/tag/v0.0.25)　·　[常见问题](https://dososo.github.io/yingcun/#help)　·　[反馈问题](https://github.com/dososo/yingcun/issues)
+## 有新版怎么更新
 
-反馈时提供系统、轻启和映存版本，说明操作步骤与报错文字。问题区公开可见，请勿发送账号、作品链接、设备标识、证书或密钥。
+1. **保留原应用。** 用上次的华为开发者账号，在轻启「管理 → 关注」找到 `harmonyos-yingcun`，点「检查更新」。用文件装的，或只看到旧的 `yingcun` 时，先[加上新地址](https://dososo.github.io/harmonyos-yingcun/#subscribe)。
+2. **只装更高的版本。** 进入「发行文件」选新 .hap，核对名称与版本，再点安装。也可从[新版下载页](https://github.com/dososo/harmonyos-yingcun/releases/latest)取文件，在轻启本地安装。
+3. **看是否更新成功。** 到「管理 → 已装」核对版本，再打开映存，试存一个自己的作品。遇到签名冲突、卸载或清数据提示时先停下。
 
----
+<details>
+<summary><b>没有新版，轻启却说快到期了？</b></summary>
 
-[爆裂队长 · dososo](https://github.com/dososo)　/　此仓库只用于映存安装包分发和使用说明，应用源码未公开。
+这时需要给已安装的版本续签。提前保留同版安装文件。
+
+1. 到「管理 → 已装」点映存，记下版本和到期日。若显示为 r1，可通过包名 `com.blcaptain.yingcun.r1` 核对。
+2. 回到列表，将映存卡片从右往左滑到底，点「续签」，留意旁边还有「卸载」。
+3. 点「选择安装包」，选与手机上**相同版本**的 .hap。找不到就从[历史版本](https://github.com/dososo/harmonyos-yingcun/releases)取回。点「完成 → 开始续签」。
+4. 完成后看实际到期日是否更晚，并重新打开映存。日期没变请勿反复续签。出现删除证书或名额不足时请停下。
+
+[详细续签步骤与验证范围](https://dososo.github.io/harmonyos-yingcun/#renew)
+
+</details>
+
+## 分享给朋友
+
+[打开分享页](https://dososo.github.io/harmonyos-yingcun/#share)，点「复制分享链接」。朋友拿到后可以按自己的情况选择安装方式。即使你已经把文件发给对方，对方仍需用自己的账号授权安装。
+
+**使用与隐私**　仅供个人学习，请只处理自己有权保存且平台允许下载的公开作品。映存无需登录视频平台。粘贴单条有效链接会立即联网，可能向第三方传送作品链接、编号或必要的媒体地址。不要提交私密链接和账号信息。[查看服务和数据去向](https://dososo.github.io/harmonyos-yingcun/#privacy)
+
+[文件与校验值](https://github.com/dososo/harmonyos-yingcun/releases/tag/v0.0.25)　·　[安装和更新的验证记录](VERIFICATION.md)　·　[反馈问题](https://github.com/dososo/harmonyos-yingcun/issues)
+
+此仓库提供映存安装包与使用资料。应用源码未公开。
+
+## 关于作者
+
+**映存 Yingcun** 由 **爆裂队长NEXT（BLCaptain）** 独立创作与维护。一款鸿蒙原生视频下载工具，让你粘贴一次链接，就能在同一页预览视频、保存封面、复制文案。
+
+- GitHub　[@dososo](https://github.com/dososo)
+- X / Twitter　[@thinkszyg](https://x.com/thinkszyg)
+- 邮箱　[blteam2026@outlook.com](mailto:blteam2026@outlook.com)
