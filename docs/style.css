@@ -203,6 +203,9 @@ figcaption{line-height:1.6;margin:12px 0 0}
   .meta{gap:7px;font-size:13px;line-height:1.4;padding-top:7px}
   .meta a,.path-title a{display:inline-flex;align-items:center;min-height:44px}
   .chapter{padding:55px 0}
+  #install{padding-top:18px}
+  #install>.kicker{display:none}
+  .paths>details>summary{padding-block:13px}
   .kicker{font-size:14px}
   h2{font-size:clamp(29px,8.3vw,39px)}
   .intro{font-size:16px;margin-top:12px}
@@ -239,6 +242,9 @@ figcaption{line-height:1.6;margin:12px 0 0}
   .steps button{padding:16px 0;font-size:15px;gap:13px}
   .preview .phone{width:min(60vw,252px)}
   .preview p{font-size:13px}
+}
+@media(max-width:740px) and (max-height:610px){
+  .paths>details>summary small{display:none}
 }
 @media(max-width:370px){
   .pill{padding:0 10px}
