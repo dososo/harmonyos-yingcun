@@ -58,6 +58,13 @@ https://github.com/dososo/yingcun
 4. 确认名称 **映存**、版本 **0.0.25** 和包名 `com.blcaptain.yingcun.r1`，再次点「安装」。助手会用你的调试授权签名。
 5. 看到「安装完成」，点「打开应用」。看到「粘贴视频链接」，就可以开始了。
 
+<table>
+<tr><th width="33%">①　添加订阅</th><th width="34%">②　选择发行文件</th><th width="33%">③　核对映存和版本</th></tr>
+<tr><td><img src="docs/media/subscribe.jpg" alt="添加订阅窗口内填写了映存的仓库地址"></td><td><img src="docs/media/release.jpg" alt="在发行文件一栏选择映存的 HAP"></td><td><img src="docs/media/confirm.jpg" alt="安装前确认应用名为映存，版本为 0.0.25"></td></tr>
+</table>
+
+以上为轻启 0.5.2 在鸿蒙模拟器中的实际画面。第一次点「安装」是取回文件，第二次才开始签装。若卡在「等待登录」，到轻启「我的」完成开发者账号授权，再回到任务点「继续安装」。
+
 <details>
 <summary><b>订阅加载不了，或已经用浏览器下载了文件</b></summary>
 

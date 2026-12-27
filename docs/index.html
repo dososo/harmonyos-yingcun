@@ -87,13 +87,21 @@
       <ol>
         <li>打开轻启，点底部「管理」，切到「关注」，点「添加订阅」。</li>
         <li>粘贴地址，点「订阅」。确认作者 <b>dososo</b>、仓库 <b>yingcun</b>。点仓库名，建议开启「仅正式版」。</li>
-        <li>向下找到「发行文件」，点 <code>yingcun-0.0.25-unsigned.hap</code> 右侧的「安装」，等待读取安装包。</li>
+        <li>向下找到「发行文件」，点 <code>yingcun-0.0.25-unsigned.hap</code> 右侧的「安装」，等待读取安装包。<a href="#screens">对照安装画面 ↓</a></li>
         <li>确认名称「映存」、版本 0.0.25、包名 <code>com.blcaptain.yingcun.r1</code>。再点「安装」，完成后点「打开应用」。看到「粘贴视频链接」就可以开始了。</li>
       </ol>
       <p class="small">HAP 是鸿蒙应用安装包。只选后缀为 .hap 的文件。GitHub 自动附带的压缩包里只有公开说明和网页资料。</p>
     </div>
-    <figure><img loading="lazy" width="720" height="1560" src="media/subscribe.jpg" alt="轻启商店的管理页，关注分类下的添加订阅弹窗"><figcaption>轻启商店 0.5.2　·　添加订阅</figcaption></figure>
+    <figure><a href="media/subscribe.jpg"><img loading="lazy" width="720" height="1560" src="media/subscribe.jpg" alt="添加订阅窗口，已粘贴映存仓库地址，点图放大"></a><figcaption>①　添加订阅　·　轻启 0.5.2 模拟器实图</figcaption></figure>
   </div>
+  <details id="screens">
+    <summary>为什么要点两次「安装」？看图对照</summary>
+    <p class="small">第一次取回文件，第二次才开始签装。下图来自轻启 0.5.2 在鸿蒙模拟器中的实际操作，点图可放大。</p>
+    <div class="guide-pair">
+      <figure><a href="media/release.jpg"><img loading="lazy" width="720" height="1560" src="media/release.jpg" alt="仓库页底部的发行文件，点 HAP 旁的安装"></a><figcaption>②　在「发行文件」中选映存的 HAP</figcaption></figure>
+      <figure><a href="media/confirm.jpg"><img loading="lazy" width="720" height="1560" src="media/confirm.jpg" alt="安装确认页显示映存 0.0.25、包名和安装按钮"></a><figcaption>③　核对映存、版本号和包名再安装</figcaption></figure>
+    </div>
+  </details>
   <div class="file" id="download">
     <div><h3>需要手动安装？</h3><p>浏览器下载后，打开轻启「管理 → 右上角工具 → 本地安装」。在「浏览 → 下载」选中 HAP，点「完成」，核对后签装。</p></div>
     <a class="button" href="https://github.com/dososo/yingcun/releases/download/v0.0.25/yingcun-0.0.25-unsigned.hap">下载 0.0.25 原包 ↓</a>
@@ -131,7 +139,7 @@
   </details>
   <details><summary>找不到订阅、安装包，或一直在排队</summary>
     <p>确认复制的是 <code>https://github.com/dososo/yingcun</code>。若应用内浏览器无法下载，用系统浏览器打开本页，再试<a href="#download">手动安装</a>。文件选择器中也可查找「下载与接收 → 下载管理器」。</p>
-    <p>轻启「管理 → 更新」点任务名称查看进度。提示「需要设备授权」时先解锁本机，点「重试」，核对授权请求。不要连续重复提交安装。</p>
+    <p>轻启「管理 → 更新」点任务名称查看进度。显示「等待登录」时，到轻启「我的」完成开发者账号授权，再回到任务点「继续安装」。提示「需要设备授权」时先解锁本机，点「重试」，核对授权请求。不要连续重复提交安装。</p>
   </details>
   <details><summary>只有封面或文案，没有下载按钮</summary>
     <p>原作品可能已失效、受访问限制，或暂时没有可用媒体。先核对作者与作品，检查网络。能看到的封面和文案仍可分别处理。仅在映存提供「改用备用解析」且你同意把链接交给备用服务时选择。</p>
