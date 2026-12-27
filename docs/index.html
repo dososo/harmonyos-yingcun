@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f6f1">
+<meta name="description" content="映存是鸿蒙原生视频下载工具。七个平台，一个用法。粘贴分享链接，在一页预览视频、保存封面、复制文案。查看轻启商店安装、更新和续签图解。">
+<title>映存 · 鸿蒙原生视频下载工具</title>
+<link rel="canonical" href="https://dososo.github.io/yingcun/">
+<link rel="icon" href="media/yingcun.svg">
+<meta property="og:title" content="映存｜视频、封面、文案，一页就够了。">
+<meta property="og:description" content="七个平台，一个用法。鸿蒙原生视频下载工具，附安装、更新与续签图解。">
+<meta property="og:image" content="https://dososo.github.io/yingcun/media/cover.jpg">
+<meta property="og:url" content="https://dososo.github.io/yingcun/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+<script defer src="guide.js"></script>
+</head>
+<body id="top">
+<header class="wrap">
+  <a class="brand" href="#top"><img src="media/yingcun.svg" alt="" width="40" height="40">映存</a>
+  <nav aria-label="主要导航"><a href="#use">用法</a><a href="#install">安装</a><a href="#update">更新</a><a href="#renew">续签</a><a class="wide" href="https://github.com/dososo/yingcun">GitHub ↗</a></nav>
+</header>
+<main>
+<section class="wrap hero">
+  <div class="intro">
+    <p class="eyebrow">鸿蒙原生视频下载工具 <span>0.0.25</span></p>
+    <h1>视频、封面、文案<br><em>一页就够了。</em></h1>
+    <p class="lead">复制分享链接，回到映存粘贴。<br>先预览，再选画质，封面也能单独存。</p>
+    <div class="actions">
+      <a class="button" href="#install">首次安装 <span aria-hidden="true">↓</span></a>
+      <button type="button" class="copy line"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M16 5V4a2 2 0 0 0-2-2H5a3 3 0 0 0-3 3v9a2 2 0 0 0 2 2h1"/></svg>复制订阅地址</button>
+    </div>
+    <p class="small">需轻启商店、开发者模式和华为开发者账号。<br>映存免平台登录。解析会使用<a href="#privacy">第三方服务</a>。</p>
+  </div>
+  <div class="scene">
+    <div class="sun"></div>
+    <div class="phone rear"><img width="650" height="1298" src="media/red.jpg" alt="小红书作品页，可按作品选择画质"></div>
+    <div class="phone front"><img width="650" height="1298" fetchpriority="high" src="media/bili.jpg" alt="映存作品页，预览西出阳关、选择两种封面、复制全文或下载视频"></div>
+  </div>
+</section>
+<section class="wrap platforms" aria-label="已验证过作品样本的平台">
+  <strong>七个平台，一个用法。</strong>
+  <ul><li>微信视频号</li><li>抖音</li><li>哔哩哔哩</li><li>小红书</li><li>微博</li><li>X</li><li>YouTube</li></ul>
+</section>
+<section id="use" class="demo">
+  <div class="wrap demo-inner">
+    <div class="how">
+      <p class="kicker">使用图解</p>
+      <h2>从一条链接，到手机图库。</h2>
+      <div class="steps">
+        <button type="button" data-shot="home" aria-pressed="true"><span>01</span><span><b>复制链接，点「粘贴」</b>在作品的分享菜单选「复制链接」。回到映存点「粘贴」。单条链接会立即联网解析，可能交给第三方。多条链接可先选一条。</span></button>
+        <button type="button" data-shot="wx" aria-pressed="false"><span>02</span><span><b>先看一眼，再决定存什么</b>轻点画面预览。点「保存图片」存封面，点「复制全文」或「复制文案」带走文字。无需先下载视频。</span></button>
+        <button type="button" data-shot="save" aria-pressed="false"><span>03</span><span><b>下载后，再点「保存至图库」</b>有多个画质时先选一档。点「下载视频」，保持映存在前台。完成后点「保存至图库」，去图库的最近项目播放。</span></button>
+      </div>
+      <p class="demo-note">仅供个人学习，请只粘贴有权保存且平台允许下载的公开链接。画质、封面数量和文案完整度因作品而异。</p>
+    </div>
+    <div class="preview"><div class="phone"><img id="shot" width="650" height="1298" loading="lazy" src="media/home.jpg" alt="映存首页的粘贴按钮"></div><p id="caption" aria-live="polite">01　粘贴分享链接</p></div>
+  </div>
+</section>
+<section class="wrap install" id="install">
+  <p class="kicker">安装指南</p>
+  <h2>先看手机里有没有轻启。</h2>
+  <p class="lede">轻启商店是第三方安装助手。它用你自己的调试授权，给安装包签名并装到这台手机。已经能用轻启签装应用，<a href="#subscribe">直接去订阅 ↓</a></p>
+  <details id="prepare" open>
+    <summary>还没有轻启商店</summary>
+    <div class="prep">
+      <ol>
+        <li><b>确认手机版本。</b>映存最低需要鸿蒙 6.0（API 20）。本指南使用的轻启 0.5.2 要求 API 24 或更高，先核对轻启当前版本的要求。</li>
+        <li><b>准备一台电脑或安卓设备。</b>打开<a href="https://quietstart.store/guide">轻启作者的安装指南 ↗</a>，按手边设备选择对应步骤。在自己的鸿蒙手机开启开发者模式，按提示连接并签装轻启。只授权你信任的设备。</li>
+        <li><b>确认能连接。</b>手机打开轻启，在「我的」登录本人华为开发者账号。按引导连接本机无线调试，确认「设备连接」显示「已连接」。不想开启调试，可在这里停止。</li>
+      </ol>
+      <p class="small">无需向映存作者提供密码、验证码、证书或设备编号。此版本通过 GitHub 分发，不在华为应用市场上架。</p>
+    </div>
+  </details>
+  <div class="subscription" id="subscribe">
+    <div>
+      <h3>已有轻启，订阅一次就好。</h3>
+      <p>请复制下面的仓库地址。以后更新也用它。</p>
+      <div class="copyrow">
+        <label for="repo">映存订阅地址</label>
+        <input id="repo" readonly spellcheck="false" value="https://github.com/dososo/yingcun">
+        <button type="button" class="copy">复制订阅地址</button>
+      </div>
+      <p class="small">看到「已复制订阅地址」就去轻启粘贴。浏览器询问时可选「本次使用允许」。提示手动复制或不想授权时，长按上方地址，全选后复制。</p>
+      <ol>
+        <li>打开轻启，点底部「管理」，切到「关注」，点「添加订阅」。</li>
+        <li>粘贴地址，点「订阅」。确认作者 <b>dososo</b>、仓库 <b>yingcun</b>。点仓库名，建议开启「仅正式版」。</li>
+        <li>向下找到「发行文件」，点 <code>yingcun-0.0.25-unsigned.hap</code> 右侧的「安装」，等待读取安装包。</li>
+        <li>确认名称「映存」、版本 0.0.25、包名 <code>com.blcaptain.yingcun.r1</code>。再点「安装」，完成后点「打开应用」。看到「粘贴视频链接」就可以开始了。</li>
+      </ol>
+      <p class="small">HAP 是鸿蒙应用安装包。只选后缀为 .hap 的文件。GitHub 自动附带的压缩包里只有公开说明和网页资料。</p>
+    </div>
+    <figure><img loading="lazy" width="720" height="1560" src="media/subscribe.jpg" alt="轻启商店的管理页，关注分类下的添加订阅弹窗"><figcaption>轻启商店 0.5.2　·　添加订阅</figcaption></figure>
+  </div>
+  <div class="file" id="download">
+    <div><h3>需要手动安装？</h3><p>浏览器下载后，打开轻启「管理 → 右上角工具 → 本地安装」。在「浏览 → 下载」选中 HAP，点「完成」，核对后签装。</p></div>
+    <a class="button" href="https://github.com/dososo/yingcun/releases/download/v0.0.25/yingcun-0.0.25-unsigned.hap">下载 0.0.25 原包 ↓</a>
+    <details><summary>查看文件名、大小与校验值</summary>
+      <p>未签名原件，260,686 字节，内部版本号 25。校验时请使用签名前的文件。</p>
+      <code>yingcun-0.0.25-unsigned.hap</code>
+      <p>SHA-256</p><code>0e01624422416a3cb63c21129e89ba410dd2742c7ffd5d9a9c76693ead3eb289</code>
+      <p><a href="https://github.com/dososo/yingcun/releases/tag/v0.0.25">查看发行说明 ↗</a></p>
+    </details>
+  </div>
+</section>
+<div class="band">
+<section class="wrap faq" id="help">
+  <p class="kicker">更新与续签</p>
+  <h2>换版本，还是快到期？</h2>
+  <p class="lede">有新版本就检查更新。签名快到期，请为当前版本续签。两种情况都先保留原应用。</p>
+  <details id="update">
+    <summary>有新版本，怎么更新？</summary>
+    <ol>
+      <li>轻启「管理 → 关注」，找到 <b>dososo/yingcun</b>，点「检查更新」。如果上次是手动安装的，可以先<a href="#subscribe">添加订阅</a>，也可从<a href="https://github.com/dososo/yingcun/releases/latest">最新发行页</a>下载新版，用原账号本地安装。首次公开版本是 0.0.25。看到相同版本就无需重复安装。</li>
+      <li>有更高版本时，点开仓库，检查发行说明与文件名，选新版本的 HAP。沿用原账号，确认包名没变，再点安装。旧版来自其他安装渠道时，先确认签名身份兼容。</li>
+      <li>完成后到轻启「管理 → 已装」核对版本。打开映存，再保存一条获准使用的作品，到图库播放确认。若提示卸载、清数据或签名冲突，先停止。</li>
+    </ol>
+  </details>
+  <details id="renew">
+    <summary>签名快到期，怎么续签？</summary>
+    <ol>
+      <li>在轻启「管理 → 已装」找到映存。有时显示包名末段 <code>r1</code>，点卡片核对包名、当前版本和到期日。建议提前处理。</li>
+      <li>回到列表，把这张卡片从右往左滑到底，点「续签」。旁边还有「卸载」，请看清再点。</li>
+      <li>点「选择安装包」，从「浏览 → 下载」选<b>相同版本</b>的 HAP。文件名可能带额外编号。找不到就从<a href="https://github.com/dososo/yingcun/releases">历史版本</a>重新下载对应原件。选错了可以重选。</li>
+      <li>点「完成」，确认后点「开始续签」。任务完成后核对到期日是否后移，并打开映存。如果日期没变，请勿连续重签。显示「预计到期」时仅供参考。</li>
+    </ol>
+    <p>轻启自身也有有效期。若轻启打不开，请先按<a href="https://quietstart.store/guide">轻启安装指南</a>恢复助手。出现证书名额不足、删证或清除数据提示时请停下，其他应用可能共用证书。</p>
+    <p class="small">以上操作在独立应用上验证过保数据更新与同版换签。映存首次通过此渠道发行，尚未实测下一版升级、有效期延长或跨到期日使用。</p>
+  </details>
+  <details><summary>找不到订阅、安装包，或一直在排队</summary>
+    <p>确认复制的是 <code>https://github.com/dososo/yingcun</code>。若应用内浏览器无法下载，用系统浏览器打开本页，再试<a href="#download">手动安装</a>。文件选择器中也可查找「下载与接收 → 下载管理器」。</p>
+    <p>轻启「管理 → 更新」点任务名称查看进度。提示「需要设备授权」时先解锁本机，点「重试」，核对授权请求。不要连续重复提交安装。</p>
+  </details>
+  <details><summary>只有封面或文案，没有下载按钮</summary>
+    <p>原作品可能已失效、受访问限制，或暂时没有可用媒体。先核对作者与作品，检查网络。能看到的封面和文案仍可分别处理。仅在映存提供「改用备用解析」且你同意把链接交给备用服务时选择。</p>
+    <p>合并和下载时保持应用在前台。若提示可能写入成功，先去图库「最近」查看，再决定要不要重试。换作品前请先保存需要的视频。</p>
+  </details>
+  <details id="privacy"><summary>使用前，了解链接和数据会发到哪里</summary>
+    <p>请仅作个人学习使用。只粘贴你有权处理且平台允许下载的公开作品。不要提交私密链接、登录凭据、访问令牌或含个人敏感信息的内容。作品授权与平台的下载规则需同时满足。</p>
+    <ul>
+      <li><b>粘贴时。</b>单条有效链接会开始联网解析。多条链接先让你选择。映存会联系原平台，并可能将选中的作品链接、必要的媒体地址和格式信息交给<a href="https://ynvan.com/wechat-channels#api">求原图</a>解析、转交媒体或合并音视频。整段分享文案留在本机。</li>
+      <li><b>补充信息时。</b>X 的作品编号可能交给 <a href="https://docs.fxembed.com/">FxEmbed</a> 查询画质。YouTube 在特定网络异常时可能将作品编号交给 <a href="https://yttools.pro/terms">YT Toolkit</a> 补充正文。主动点「改用备用解析」时才会将标准作品网址交给 <a href="https://save.brianrianrehan.com/legal">WebDownloader</a>。</li>
+      <li><b>保存时。</b>下载中的视频先存在应用临时目录。点保存后写入系统图库。复制文案会写入系统剪贴板。</li>
+    </ul>
+    <p>第三方服务可能处理 IP 地址、设备或客户端信息、网址及任务状态，也可能限流、调整或停止服务。映存无法保证第三方的保存期限、服务容量或所有链接可用。若不同意，请勿提交链接。</p>
+    <p>本站不读取剪贴板，只有点击复制按钮时才尝试写入订阅地址。GitHub、轻启商店和华为账号服务分别处理访问、下载及签名相关数据。</p>
+  </details>
+  <details><summary>遇到问题，怎么反馈？</summary>
+    <p>在 <a href="https://github.com/dososo/yingcun/issues">GitHub 问题区</a>留下手机系统版本、映存与轻启版本、出错步骤和提示文字。内容会公开，请先遮挡账号、设备信息和作品链接，不要上传证书、密钥或验证码。</p>
+  </details>
+</section></div>
+</main>
+<footer class="wrap"><a class="brand" href="#top"><img src="media/yingcun.svg" width="32" height="32" alt="">映存</a><span>爆裂队长 · dososo</span><a href="#privacy">隐私说明</a><a href="https://github.com/dososo/yingcun">GitHub ↗</a><a href="#top">回顶部 ↑</a></footer>
+<div id="status" role="status" aria-live="polite"></div>
+</body>
+</html>
